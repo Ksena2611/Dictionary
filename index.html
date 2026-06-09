@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="WordFun">
+    <link rel="apple-touch-icon" href="icon.png">
+    
+    <title>English Word Fun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-card">
+    <h1> ENGLISH WORD FUN </h1>
+    
+    <div class="box">
+        <h3>ADD NEW WORDS!</h3>
+        <input id="eng" placeholder="[ Enter English Word ]">
+        <input id="ukr" placeholder="[ Enter Ukrainian Translation ]">
+        <button class="add-btn" onclick="addWord()">ADD TO DICTIONARY! 📚</button>
+    </div>
+
+    <div class="trainer-box" id="test-section">
+        <h3 id="question">Додайте слова, щоб почати!</h3>
+        <div id="options-container"></div>
+        <p id="score-text">Рахунок: 0</p>
+    </div>
+
+    <button class="toggle-btn" onclick="toggleList()">👁 Edit Words</button>
+    <div class="box" id="word-list-box" style="display: none;">
+        <h3>YOUR WORDS:</h3>
+        <ul id="word-list"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
